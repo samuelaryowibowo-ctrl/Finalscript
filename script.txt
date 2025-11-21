@@ -1,0 +1,16 @@
+<!DOCTYPE htm1>
+<htm1>
+<head>
+	<tittle>Final project HTML</tittle>
+</head>
+<body style"font-family! Arial.">
+	<h1>Final project Siswa<h1>
+	<p>Silakan edit halaman ini menjadi karya terbaikmu!</p>
+	
+	<h2>Nama:</h2>
+	<p>(Isi Nama Siswa)</p>
+	
+	<h2>Deskripsi Website!</h2>
+	<p>(Siswa bisa menulis deskripsi wbsite di sini)</p>
+</body>
+</html>
